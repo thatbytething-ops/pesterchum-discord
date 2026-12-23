@@ -1,0 +1,5 @@
+.env
+node_modules
+packages-store
+pnpm-workspace.yaml
+users.db
